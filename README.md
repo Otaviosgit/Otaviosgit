@@ -29,7 +29,7 @@ Sou **Otavio Sopran**, desenvolvedor web e criador da **DevnHack**. Quando desen
 ██  ██ ██      ██  ██&#32;
 █████  ██████   ████ &#32;
 
-01  /  DESENVOLVIMENTO WEB</pre>
+01 / DESENVOLVIMENTO WEB</pre>
 
 Com **HTML, CSS e JavaScript**, criei cinco sites demonstrativos. Neles, você pode escolher um horário, simular um orçamento ou acompanhar um pedido pelo celular.
 
@@ -52,7 +52,7 @@ Depois do resumo, a linha do tempo mostra as etapas do atendimento. Todos os ped
 ██  ██ ██  ██ ██     ██ ██&#32;
 ██  ██ ██  ██  █████ ██  ██
 
-02  /  SEGURANÇA DE APLICAÇÕES</pre>
+02 / SEGURANÇA DE APLICAÇÕES</pre>
 
 Em **AppSec**, estudo o controle de acesso em aplicações web e APIs. Também desenvolvo o **DevnHack Nexus** para pesquisar avisos de segurança por produto ou CVE e comparar as orientações das fontes originais.
 
