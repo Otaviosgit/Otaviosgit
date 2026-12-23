@@ -15,6 +15,11 @@
  ####    88   ## ##    ##    8888  ####     ####   8888  ##    ##  ## 88 88 ##   ##
 -->
 
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/onda-mobile.png">
+  <img src="./assets/onda.png" alt="Otavio Sopran · DevnHack · Desenvolvimento web e segurança de aplicações" width="100%">
+</picture>
+
 Sou **Otavio Sopran**, desenvolvedor web e criador da **DevnHack**. Quando desenho uma interface, penso em quem vai usá-la e em como proteger os dados dessa pessoa.
 
 <pre align="center">
